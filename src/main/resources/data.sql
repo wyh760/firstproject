@@ -74,3 +74,8 @@ VALUES (5, '동네 맛집 김밥...', '동네 맛집 김밥...맛있다는데 �
 -- ID 6번 데이터 (경동시장 카페)
 INSERT INTO TOPICS (ID, TITLE, BODY, IMAGE_URL)
 VALUES (6, '경동시장 카페', '경동시장 카페가야하나', '/images/cafe6.png');
+
+INSERT INTO TOPICS (ID, TITLE, BODY, IMAGE_URL)
+VALUES (7, '이디야 카페', '이디야 음료수는 달아', '/images/cafe7.png');
+
+ALTER TABLE topics ALTER COLUMN id RESTART WITH 100;
